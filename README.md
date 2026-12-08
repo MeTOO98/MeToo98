@@ -28,7 +28,7 @@
     <td align="center" width="50%" valign="top">
       <h3>Languages & Scripting</h3>
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python" />
-      <img src="https://img.shields.io/badge/SQL_/_T--SQL-336791?style=flat&logoColor=white" alt="SQL / T-SQL" />
+      <img src="https://img.shields.io/badge/SQL_/_T--SQL-336791?style=flat&logoColor=white" alt="SQL" />
       <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnu-bash&logoColor=white" alt="Bash" />
       <img src="https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white" alt="C" />
     </td>

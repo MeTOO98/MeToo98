@@ -25,7 +25,7 @@
 - I work as a **Data Engineer & Data Analyst**, designing and maintaining end-to-end data pipelines and analytical solutions
 - Passionate about transforming messy, raw data into clean, reliable, and meaningful insights
 - Strong foundation in **Statistics** — probability, descriptive & inferential statistics — powering data-driven decisions
-- Skilled in **Exploratory Data Analysis (EDA)** with Python to uncover patterns before building models
+- Skilled in **Exploratory Data Analysis (EDA)** with Python to uncover patterns and extract insights from raw data
 - Building **workflow automations** with n8n and exploring **RAG pipelines** with vector databases
 - Experienced with cloud platforms and the modern data stack
 - Always open to collaborating on interesting data projects
@@ -34,64 +34,89 @@
 
 ## Tech Stack & Skills
 
-### Programming Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![Shell Script](https://img.shields.io/badge/Shell_Scripting-121011?style=for-the-badge&logo=gnu-bash&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+<table align="center">
+<tr>
+<td align="center" width="50%">
+
+### Languages & Scripting
+
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=python,c,bash,powershell&theme=dark" />
+</a>
+
+</td>
+<td align="center" width="50%">
 
 ### Data Analysis & Statistics
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
-![Statistics](https://img.shields.io/badge/Statistics-4C9AFF?style=for-the-badge&logo=googlescholar&logoColor=white)
-![EDA](https://img.shields.io/badge/EDA-FF6F00?style=for-the-badge&logo=python&logoColor=white)
+
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=pandas,numpy,matplotlib&theme=dark" />
+</a>
+
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![Looker Studio](https://img.shields.io/badge/Looker_Studio-669DF6?style=for-the-badge&logo=googledatastudio&logoColor=white)
-![Microsoft Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Statistics](https://img.shields.io/badge/Statistics_(Descriptive_+_Inferential)-4C9AFF?style=for-the-badge&logo=googlescholar&logoColor=white)
+![EDA](https://img.shields.io/badge/EDA-FF6F00?style=for-the-badge&logo=python&logoColor=white)
+
+</td>
+</tr>
+<tr>
+<td align="center" width="50%">
 
 ### Databases & Data Modeling
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white)
+
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,snowflake&theme=dark" />
+</a>
+
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Vector Databases](https://img.shields.io/badge/Vector_Databases-412991?style=for-the-badge&logo=pinecone&logoColor=white)
 ![Airtable](https://img.shields.io/badge/Airtable-18BFFF?style=for-the-badge&logo=airtable&logoColor=white)
 
+</td>
+<td align="center" width="50%">
+
 ### Data Engineering & Big Data
-![Apache Airflow](https://img.shields.io/badge/Apache_Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white)
-![SSIS](https://img.shields.io/badge/SSIS-CC2927?style=for-the-badge&logo=microsoft&logoColor=white)
-![Pentaho](https://img.shields.io/badge/Pentaho-1966AE?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNkYPhfDwAChwGA60e6kgAAAABJRU5ErkJggg==&logoColor=white)
-![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
+
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=airflow,spark,kafka,docker,git&theme=dark" />
+</a>
+
 ![Hadoop](https://img.shields.io/badge/Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black)
 ![Hive](https://img.shields.io/badge/Hive-FDEE21?style=for-the-badge&logo=apachehive&logoColor=black)
-![Kafka](https://img.shields.io/badge/Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![SSIS](https://img.shields.io/badge/SSIS-CC2927?style=for-the-badge&logo=microsoft&logoColor=white)
+![Pentaho](https://img.shields.io/badge/Pentaho-1966AE?style=for-the-badge&logoColor=white)
+
+</td>
+</tr>
+<tr>
+<td align="center" width="50%">
 
 ### AI, Automation & Emerging Tech
+
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=python&theme=dark" />
+</a>
+
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
-![RAG](https://img.shields.io/badge/RAG-FF6F61?style=for-the-badge&logo=openai&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG_Pipelines-FF6F61?style=for-the-badge&logo=openai&logoColor=white)
 ![LLM Basics](https://img.shields.io/badge/LLM_Basics-412991?style=for-the-badge&logo=openai&logoColor=white)
 
+</td>
+<td align="center" width="50%">
+
 ### Cloud & Platforms
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=aws,linux&theme=dark" />
+</a>
+
 ![Microsoft Fabric](https://img.shields.io/badge/Microsoft_Fabric-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
----
-
-## Featured Projects
-
-| Project | Description | Stack |
-|---|---|---|
-| **Olist E-Commerce Pipeline** | End-to-end Microsoft Fabric pipeline (SQL Server → Bronze → Silver → Gold → Power BI) with Galaxy Schema & incremental loading | Fabric, PySpark, T-SQL, Power BI |
-| **Real Estate ETL Pipeline** | Automated scraping → Airflow/SSIS → SQL Server warehouse → Power BI market dashboard | Airflow, SSIS, SQL Server, Power BI |
-| **Hotel Reservation DB** | Designed & managed a full SQL Server database for bookings & customers | SQL Server, T-SQL |
-| **Wuzzuf Job Scraper** | Automated Python scraper extracting job listings from Wuzzuf | BeautifulSoup, Requests, Selenium |
-| **Accidents by Cars Dashboard** | Interactive dashboard analyzing car accident data | Power BI |
-| **HR Dashboard** | HR analytics dashboard for workforce insights | Power BI |
-| **Homicides by Country** | Global homicide dataset analysis & visualization | Python, Pandas |
-| **Excel-Based CRM** | Consolidated customer data from WhatsApp groups into a categorized CRM system | Excel, Data Cleaning |
+</td>
+</tr>
+</table>
 
 ---
 
@@ -121,11 +146,13 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=MeTOO98&label=Profile%20Views&color=36BCF7&style=flat" alt="Profile Views" />
+  <b>Let's connect and build something useful with data</b>
 </p>
 
 <p align="center">
-  <i>"Data is the new oil — but only valuable once refined."</i>
+  <a href="mailto:mohamedelmetwally998@gmail.com"><img src="https://img.shields.io/badge/Connect_with_me_on_Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
+</p>
+
 </p>
 
 

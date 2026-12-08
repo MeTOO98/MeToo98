@@ -10,11 +10,6 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/MeTOO98"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
-  <a href="mailto:mohamedelmetwally998@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
-</p>
-
-<p align="center">
   <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="650" alt="Developer Animation" />
 </p>
 
@@ -26,6 +21,7 @@
 - Passionate about transforming messy, raw data into clean, reliable, and actionable insights using **Medallion Architecture** (Bronze / Silver / Gold) and **Star, Snowflake, and Galaxy** schemas
 - Strong foundation in **probability**, **descriptive & inferential statistics**, and **Exploratory Data Analysis (EDA)** in Python
 - Experienced in **workflow automation** with **n8n**, structured tracking in **Airtable**, web scraping, and foundational **RAG & vector databases**
+- B.Sc. in Mechatronics Engineering (Mansoura University) & ITI Data Engineering graduate
 - Always open to collaborating on interesting data projects
 
 ---
@@ -71,9 +67,6 @@
       <h3>Data Engineering & Big Data</h3>
       <img src="https://img.shields.io/badge/Airflow-017CEE?style=flat&logo=apacheairflow&logoColor=white" alt="Airflow" />
       <img src="https://img.shields.io/badge/PySpark-E25A1C?style=flat&logo=apachespark&logoColor=white" alt="PySpark" />
-      <img src="https://img.shields.io/badge/Kafka-231F20?style=flat&logo=apachekafka&logoColor=white" alt="Kafka" />
-      <img src="https://img.shields.io/badge/Hadoop-0284C7?style=flat&logo=apachehadoop&logoColor=white" alt="Hadoop" />
-      <img src="https://img.shields.io/badge/Hive-CA8A04?style=flat&logo=apachehive&logoColor=white" alt="Hive" />
       <img src="https://img.shields.io/badge/SSIS-B91C1C?style=flat&logo=microsoft&logoColor=white" alt="SSIS" />
       <img src="https://img.shields.io/badge/Pentaho-1D4ED8?style=flat&logo=dataiku&logoColor=white" alt="Pentaho" />
     </td>
@@ -100,7 +93,5 @@
 ---
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c9067d.gif" width="380" alt="Thank You Animation" /><br/><br/>
-  <b>Let's connect and build something useful with data</b><br/><br/>
-  <a href="mailto:mohamedelmetwally998@gmail.com"><img src="https://img.shields.io/badge/Send_me-an_Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c9067d.gif" width="380" alt="Thank You Animation" />
 </p>

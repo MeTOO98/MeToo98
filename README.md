@@ -9,6 +9,9 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Data+Engineer+%7C+Data+Analyst;ETL+%7C+Pipeline+Builder+%7C+Dashboards;Always+learning%2C+always+growing" alt="Typing SVG" />
 </p>
 
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="650" alt="Developer Animation" />
+</p>
 
 ---
 
@@ -18,6 +21,7 @@
 - Passionate about transforming messy, raw data into clean, reliable, and actionable insights using **Medallion Architecture** (Bronze / Silver / Gold) and **Star, Snowflake, and Galaxy** schemas
 - Strong foundation in **probability**, **descriptive & inferential statistics**, and **Exploratory Data Analysis (EDA)** in Python
 - Experienced in **workflow automation** with **n8n**, structured tracking in **Airtable**, web scraping, and foundational **RAG & vector databases**
+- B.Sc. in Mechatronics Engineering (Mansoura University) & ITI Data Engineering graduate
 - Always open to collaborating on interesting data projects
 
 ---
@@ -29,9 +33,8 @@
     <td align="center" width="50%" valign="top">
       <h3>Languages & Scripting</h3>
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python" />
-      <img src="https://img.shields.io/badge/SQL_/_T--SQL-336791?style=flat&logo=postgresql&logoColor=white" alt="SQL / T-SQL" />
+      <img src="https://img.shields.io/badge/SQL_/_T--SQL-336791?style=flat&logoColor=white" alt="SQL / T-SQL" />
       <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnu-bash&logoColor=white" alt="Bash" />
-      <img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat&logo=powershell&logoColor=white" alt="PowerShell" />
       <img src="https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white" alt="C" />
     </td>
     <td align="center" width="50%" valign="top">

@@ -18,7 +18,6 @@
 - Passionate about transforming messy, raw data into clean, reliable, and actionable insights using **Medallion Architecture** (Bronze / Silver / Gold) and **Star, Snowflake, and Galaxy** schemas
 - Strong foundation in **probability**, **descriptive & inferential statistics**, and **Exploratory Data Analysis (EDA)** in Python
 - Experienced in **workflow automation** with **n8n**, structured tracking in **Airtable**, web scraping, and foundational **RAG & vector databases**
-- B.Sc. in Mechatronics Engineering (Mansoura University) & ITI Data Engineering graduate
 - Always open to collaborating on interesting data projects
 
 ---
